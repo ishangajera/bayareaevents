@@ -1,0 +1,6 @@
+{
+  "name": "Bay Area Family Events",
+  "description": "Upgraded Bay Area family events directory with fixed Pacific Time rendering, noise filtering, recovered event feeds, interactive map, day planner, and live source-health diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
